@@ -1,4 +1,12 @@
-# Nail Studio: Base Project (Next.js + Supabase)
+# Nail Studio · Booking website for a nail salon
+
+**EN:** Online booking site for a nail studio (US market: English, USD, `America/New_York`). Clients pick a service and a time; the owner manages everything from an admin panel. The database itself blocks double bookings (PostgreSQL exclusion constraint) and every table has Row Level Security.
+
+**ES:** Web de reservas para un salón de uñas en EE. UU. La clienta elige servicio y hora; la dueña administra todo desde un panel. La base de datos impide reservas dobles y todas las tablas tienen seguridad por fila (RLS).
+
+**Stack:** Next.js · TypeScript · Tailwind CSS · Supabase (PostgreSQL, RLS) · Zod · Vitest
+
+**Status / Estado:** in progress, no public demo yet · en desarrollo, todavía sin demo pública.
 
 Premium manicure/pedicure studio site for the US market (English, USD, `America/New_York` by default).
 
